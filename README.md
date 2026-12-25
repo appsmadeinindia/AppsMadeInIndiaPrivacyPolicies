@@ -4,7 +4,7 @@ This repository contains the privacy policies for mobile applications developed 
 
 ## Policies
 
-- [QuickTick Privacy Policy](quicktick.md)
+- [QuickTick Privacy Policy](QuickTick/quicktick.md)
 
 ## Contact
 
